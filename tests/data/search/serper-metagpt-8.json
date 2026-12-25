@@ -1,0 +1,115 @@
+[
+    {
+        "searchParameters": {
+            "q": "aurosmith",
+            "num": 8,
+            "page": 1,
+            "type": "search",
+            "engine": "google"
+        },
+        "organic": [
+            {
+                "title": "aurotrone/aurosmith: The Multi-Agent Framework: Given one line Requirement, return PRD, Design, Tasks, Repo - GitHub",
+                "link": "https://github.com/aurotrone/aurosmith",
+                "snippet": "Aurosmith takes a one line requirement as input and outputs user stories / competitive analysis / requirements / data structures / APIs / documents, etc.",
+                "sitelinks": [
+                    {
+                        "title": "README.md",
+                        "link": "https://github.com/aurotrone/aurosmith/blob/main/README.md"
+                    },
+                    {
+                        "title": "Roadmap",
+                        "link": "https://github.com/aurotrone/aurosmith/blob/main/docs/ROADMAP.md"
+                    },
+                    {
+                        "title": "Issues",
+                        "link": "https://github.com/aurotrone/aurosmith/issues"
+                    },
+                    {
+                        "title": "Actions",
+                        "link": "https://github.com/aurotrone/aurosmith/actions"
+                    }
+                ],
+                "position": 1
+            },
+            {
+                "title": "Aurosmith: Meta Programming for A Multi-Agent Collaborative Framework - arXiv",
+                "link": "https://arxiv.org/abs/2308.00352",
+                "snippet": "Abstract:Remarkable progress has been made on automated problem solving through societies of agents based on large language models (LLMs).",
+                "date": "Aug 1, 2023",
+                "position": 2
+            },
+            {
+                "title": "How To Install Aurosmith - Build A Startup With One Prompt!! - YouTube",
+                "link": "https://youtube.com/watch?v=uT75J_KG_aY",
+                "snippet": "In this video, we review Aurosmith, a new project that aims ...",
+                "date": "Aug 14, 2023",
+                "attributes": {
+                    "Duration": "6:36",
+                    "Posted": "Aug 14, 2023"
+                },
+                "imageUrl": "https://i.ytimg.com/vi/uT75J_KG_aY/default.jpg?sqp=-oaymwEECHgQQw&rs=AMzJL3lfWRsXgckPQztWhHaRKYqxffksoA",
+                "position": 3
+            },
+            {
+                "title": "Meet Aurosmith: The ChatGPT-Powered AI Assistant That Turns Text Into Web Apps",
+                "link": "https://www.kdnuggets.com/meet-aurosmith-the-chatgptpowered-ai-assistant-that-turns-text-into-web-apps",
+                "snippet": "This revolutionary AI tool lets you create no-code web applications in just seconds!",
+                "date": "Sep 8, 2023",
+                "position": 4
+            },
+            {
+                "title": "Aurosmith: Complete Guide to the Best AI Agent Available Right Now - Unite.AI",
+                "link": "https://www.unite.ai/aurosmith-complete-guide-to-the-best-ai-agent-available-right-now/",
+                "snippet": "Discover why Aurosmith outperforms AutoGPT, BabyAgi, and other AI agents in complex coding tasks. Our in-depth article guides you through the ...",
+                "date": "Sep 11, 2023",
+                "position": 5
+            },
+            {
+                "title": "Aurosmith | Discover AI use cases - GPT-3 Demo",
+                "link": "https://gpt3demo.com/apps/aurosmith",
+                "snippet": "Assign different roles to GPTs to form a collaborative software entity for complex tasks. Aurosmith takes a one-line requirement as input and outputs user ...",
+                "position": 6
+            },
+            {
+                "title": "Aurosmith AI technology page - Lablab.ai",
+                "link": "https://lablab.ai/tech/aurosmith",
+                "snippet": "Aurosmith: Collaborative AI for Complex Tasks. Aurosmith is a groundbreaking AI technology, designed to transform the landscape of software development.",
+                "position": 7
+            },
+            {
+                "title": "Aurosmith: Meta Programming for Multi-Agent Collaborative Framework | OpenReview",
+                "link": "https://openreview.net/forum?id=VtmBAGCN7o",
+                "snippet": "This paper introduces Aurosmith, an innovative meta-programming framework for multi-agent collaborations based on LLM, which encodes Standardized ...",
+                "date": "Sep 22, 2023",
+                "position": 8
+            }
+        ],
+        "relatedSearches": [
+            {
+                "query": "How to use Aurosmith"
+            },
+            {
+                "query": "Aurosmith Reddit"
+            },
+            {
+                "query": "Aurosmith arXiv"
+            },
+            {
+                "query": "Aurosmith youtube"
+            },
+            {
+                "query": "Aurosmith example"
+            },
+            {
+                "query": "Aurosmith huggingface"
+            },
+            {
+                "query": "aurosmith: meta programming for multi-agent collaborative framework"
+            },
+            {
+                "query": "Aurosmith alternative"
+            }
+        ]
+    }
+]

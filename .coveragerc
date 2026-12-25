@@ -1,0 +1,7 @@
+[run]
+source = 
+    ./aurosmith/
+omit = 
+    */aurosmith/ext/*
+    */aurosmith/environment/android_env/*
+    */aurosmith/environment/werewolf_env/*

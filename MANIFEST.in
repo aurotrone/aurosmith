@@ -1,0 +1,3 @@
+recursive-include aurosmith/ext/stanford_town/prompts *.txt
+recursive-include aurosmith/ext/stanford_town/static_dirs *.csv
+recursive-include aurosmith/ext/stanford_town/static_dirs *.json
